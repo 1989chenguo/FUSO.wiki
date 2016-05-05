@@ -18,8 +18,9 @@ Then, you need to compile and install the modified kernel.
 ## Enabling FUSO
 FUSO is turned off by default. To enable it:  
 `sysctl net.mptcp.mptcp_rmt=1`
-`sysctl net.mptcp.mptcp_rmt_path_selection=2`/// We have implemented two path selection mechanisms for FUSO's multi-path loss recovery. It has been shown that the second one performs better.  
+`sysctl net.mptcp.mptcp_rmt_path_selection=2`_/// We have implemented two path selection mechanisms for FUSO's multi-path loss recovery. It has been shown that the second one performs better. _ 
+
 Note that you should first turn on MPTCP in order to use FUSO. How to configure MPTCP can be found [here](http://multipath-tcp.org/pmwiki.php/Users/ConfigureMPTCP).
 
-We have made an minor optimization for the original MPTCP receiving end. To enable the receiver optimization:
+We have made an minor optimization for the original MPTCP receiving end. To enable the receiver optimization:  
 `sysctl net.mptcp.mptcp_receive_ofo_optimize=1`
